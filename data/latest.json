@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-03T21:46:27Z",
+  "updated": "2026-12-04T11:14:26Z",
   "values": {
     "vix": {
-      "value": 18.38,
-      "date": "2026-12-02",
+      "value": 18.46,
+      "date": "2026-12-03",
       "source": "Cboe VIX"
     },
     "vixTerm": {
-      "value": -0.62,
-      "date": "2026-12-02",
+      "value": -0.47,
+      "date": "2026-12-03",
       "source": "Cboe VIX9D - VIX"
     },
     "hyStruct": {
@@ -27,13 +27,13 @@
       "source": "FRED CPIAUCSL, sur 12 mois"
     },
     "us10y": {
-      "value": 5.07,
-      "date": "2026-12-02",
-      "source": "FRED DGS10"
+      "value": 5.08,
+      "date": "2026-12-03",
+      "source": "Trésor US"
     },
     "concentration": {
-      "value": 36.5,
-      "date": "2026-12-03",
+      "value": 36.3,
+      "date": "2026-12-04",
       "source": "slickcharts.com"
     },
     "buffett": {
@@ -51,13 +51,13 @@
       "high": 664.14,
       "highDate": "2026-11-13",
       "chg1m": 1.71,
-      "weeklyClose": 643.85,
-      "weeklyDate": "2026-11-27",
+      "weeklyClose": 656.67,
+      "weeklyDate": "2026-12-03",
       "source": "abcbourse + historique du robot"
     },
     "bund10y": {
-      "value": 3.35,
-      "date": "2026-12-02",
+      "value": 3.31,
+      "date": "2026-12-03",
       "source": "BCE, taux 10 ans zone euro AAA"
     },
     "euCpi": {
@@ -66,25 +66,25 @@
       "source": "HICP zone euro sur 12 mois (Eurostat EA TOTAL)"
     },
     "kospiDD": {
-      "value": -39.46,
-      "date": "2026-12-03",
-      "last": 5518.27,
+      "value": -42.49,
+      "date": "2026-12-04",
+      "last": 5241.55,
       "high": 9114.55,
       "highDate": "2026-06-22",
-      "chg1m": -2.31,
-      "weeklyClose": 4915.68,
-      "weeklyDate": "2026-11-27",
+      "chg1m": -7.78,
+      "weeklyClose": 5241.55,
+      "weeklyDate": "2026-12-04",
       "source": "Kospi (Naver), source officielle"
     },
     "taiexDD": {
-      "value": -15.61,
-      "date": "2026-12-03",
-      "last": 42043.09,
+      "value": -17.78,
+      "date": "2026-12-04",
+      "last": 40963.46,
       "high": 49822.55,
       "highDate": "2026-10-06",
-      "chg1m": -2.92,
-      "weeklyClose": 39308.08,
-      "weeklyDate": "2026-11-27",
+      "chg1m": -4.62,
+      "weeklyClose": 40963.46,
+      "weeklyDate": "2026-12-04",
       "source": "Taiex (TWSE), source officielle"
     }
   },
