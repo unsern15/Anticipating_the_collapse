@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-04T11:14:26Z",
+  "updated": "2026-12-05T03:48:02Z",
   "values": {
     "vix": {
-      "value": 18.46,
-      "date": "2026-12-03",
+      "value": 21.67,
+      "date": "2026-12-04",
       "source": "Cboe VIX"
     },
     "vixTerm": {
-      "value": -0.47,
-      "date": "2026-12-03",
+      "value": 0.88,
+      "date": "2026-12-04",
       "source": "Cboe VIX9D - VIX"
     },
     "hyStruct": {
       "value": 3.48,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "FRED BAMLH0A0HYM2"
     },
     "hyAccel": {
       "value": -29.0,
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "source": "FRED BAMLH0A0HYM2, 5 séances"
     },
     "usCpi": {
@@ -32,8 +32,8 @@
       "source": "Trésor US"
     },
     "concentration": {
-      "value": 36.3,
-      "date": "2026-12-04",
+      "value": 36.0,
+      "date": "2026-12-05",
       "source": "slickcharts.com"
     },
     "buffett": {
@@ -45,14 +45,14 @@
       "rank": 100
     },
     "stoxxDD": {
-      "value": -1.12,
-      "date": "2026-12-03",
-      "last": 656.67,
+      "value": -1.14,
+      "date": "2026-12-04",
+      "last": 656.6,
       "high": 664.14,
       "highDate": "2026-11-13",
-      "chg1m": 1.71,
-      "weeklyClose": 656.67,
-      "weeklyDate": "2026-12-03",
+      "chg1m": -0.12,
+      "weeklyClose": 656.6,
+      "weeklyDate": "2026-12-04",
       "source": "abcbourse + historique du robot"
     },
     "bund10y": {
