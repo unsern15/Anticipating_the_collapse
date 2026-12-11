@@ -1,63 +1,63 @@
 {
-  "updated": "2026-12-10T10:44:24Z",
+  "updated": "2026-12-11T11:45:32Z",
   "values": {
     "vix": {
-      "value": 20.73,
-      "date": "2026-12-09",
+      "value": 26.23,
+      "date": "2026-12-10",
       "source": "Cboe VIX"
     },
     "vixTerm": {
-      "value": 0.96,
-      "date": "2026-12-09",
+      "value": 2.11,
+      "date": "2026-12-10",
       "source": "Cboe VIX9D - VIX"
     },
     "hyStruct": {
-      "value": 3.6,
-      "date": "2026-12-08",
+      "value": 3.65,
+      "date": "2026-12-09",
       "source": "FRED BAMLH0A0HYM2"
     },
     "hyAccel": {
-      "value": 9.0,
-      "date": "2026-12-08",
+      "value": 17.0,
+      "date": "2026-12-09",
       "source": "FRED BAMLH0A0HYM2, 5 séances"
     },
     "usCpi": {
-      "value": 4.08,
-      "date": "2026-10-01",
-      "source": "FRED CPIAUCSL, sur 12 mois"
+      "value": 3.68,
+      "date": "2026-11",
+      "source": "BLS, CPI sur 12 mois"
     },
     "us10y": {
-      "value": 4.92,
-      "date": "2026-12-09",
+      "value": 4.93,
+      "date": "2026-12-10",
       "source": "Trésor US"
     },
     "concentration": {
       "value": 36.0,
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "source": "slickcharts.com"
     },
     "buffett": {
-      "value": 255.0,
-      "date": "2026-04-01",
+      "value": 254.7,
+      "date": "2026-07-01",
       "source": "Fed Z.1 NCBEILQ027S / PIB, trimestriel",
-      "mean": 87.2,
+      "mean": 87.9,
       "peak2000": 162.6,
-      "rank": 100
+      "rank": 99
     },
     "stoxxDD": {
-      "value": -1.22,
-      "date": "2026-12-09",
-      "last": 656.02,
+      "value": -2.46,
+      "date": "2026-12-10",
+      "last": 647.81,
       "high": 664.14,
       "highDate": "2026-11-13",
-      "chg1m": -0.08,
-      "weeklyClose": 656.6,
-      "weeklyDate": "2026-12-04",
+      "chg1m": -1.6,
+      "weeklyClose": 647.81,
+      "weeklyDate": "2026-12-10",
       "source": "abcbourse + historique du robot"
     },
     "bund10y": {
-      "value": 3.23,
-      "date": "2026-12-08",
+      "value": 3.2,
+      "date": "2026-12-10",
       "source": "BCE, taux 10 ans zone euro AAA"
     },
     "euCpi": {
@@ -66,25 +66,25 @@
       "source": "HICP zone euro sur 12 mois (Eurostat EA TOTAL)"
     },
     "kospiDD": {
-      "value": -41.29,
-      "date": "2026-12-10",
-      "last": 5351.09,
+      "value": -44.44,
+      "date": "2026-12-11",
+      "last": 5064.32,
       "high": 9114.55,
       "highDate": "2026-06-22",
-      "chg1m": 2.14,
-      "weeklyClose": 5241.55,
-      "weeklyDate": "2026-12-04",
+      "chg1m": -5.79,
+      "weeklyClose": 5064.32,
+      "weeklyDate": "2026-12-11",
       "source": "Kospi (Naver), source officielle"
     },
     "taiexDD": {
-      "value": -21.96,
-      "date": "2026-12-10",
-      "last": 38880.12,
+      "value": -26.11,
+      "date": "2026-12-11",
+      "last": 36814.39,
       "high": 49822.55,
       "highDate": "2026-10-06",
-      "chg1m": -8.97,
-      "weeklyClose": 40963.46,
-      "weeklyDate": "2026-12-04",
+      "chg1m": -16.82,
+      "weeklyClose": 36814.39,
+      "weeklyDate": "2026-12-11",
       "source": "Taiex (TWSE), source officielle"
     }
   },
