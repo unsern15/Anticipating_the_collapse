@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-11T11:45:32Z",
+  "updated": "2026-12-12T11:57:50Z",
   "values": {
     "vix": {
-      "value": 26.23,
-      "date": "2026-12-10",
+      "value": 23.25,
+      "date": "2026-12-11",
       "source": "Cboe VIX"
     },
     "vixTerm": {
-      "value": 2.11,
-      "date": "2026-12-10",
+      "value": 0.04,
+      "date": "2026-12-11",
       "source": "Cboe VIX9D - VIX"
     },
     "hyStruct": {
-      "value": 3.65,
-      "date": "2026-12-09",
+      "value": 3.76,
+      "date": "2026-12-10",
       "source": "FRED BAMLH0A0HYM2"
     },
     "hyAccel": {
-      "value": 17.0,
-      "date": "2026-12-09",
+      "value": 28.0,
+      "date": "2026-12-10",
       "source": "FRED BAMLH0A0HYM2, 5 séances"
     },
     "usCpi": {
@@ -27,13 +27,13 @@
       "source": "BLS, CPI sur 12 mois"
     },
     "us10y": {
-      "value": 4.93,
-      "date": "2026-12-10",
+      "value": 4.88,
+      "date": "2026-12-11",
       "source": "Trésor US"
     },
     "concentration": {
-      "value": 36.0,
-      "date": "2026-12-11",
+      "value": 36.2,
+      "date": "2026-12-12",
       "source": "slickcharts.com"
     },
     "buffett": {
@@ -45,14 +45,14 @@
       "rank": 99
     },
     "stoxxDD": {
-      "value": -2.46,
-      "date": "2026-12-10",
-      "last": 647.81,
+      "value": -3.08,
+      "date": "2026-12-11",
+      "last": 643.67,
       "high": 664.14,
       "highDate": "2026-11-13",
-      "chg1m": -1.6,
-      "weeklyClose": 647.81,
-      "weeklyDate": "2026-12-10",
+      "chg1m": -2.92,
+      "weeklyClose": 643.67,
+      "weeklyDate": "2026-12-11",
       "source": "abcbourse + historique du robot"
     },
     "bund10y": {
