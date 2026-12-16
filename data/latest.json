@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-15T16:12:47Z",
+  "updated": "2026-12-16T09:57:33Z",
   "values": {
     "vix": {
-      "value": 24.61,
-      "date": "2026-12-14",
+      "value": 25.4,
+      "date": "2026-12-15",
       "source": "Cboe VIX"
     },
     "vixTerm": {
-      "value": 0.66,
-      "date": "2026-12-14",
+      "value": 0.64,
+      "date": "2026-12-15",
       "source": "Cboe VIX9D - VIX"
     },
     "hyStruct": {
-      "value": 3.8,
-      "date": "2026-12-11",
+      "value": 3.85,
+      "date": "2026-12-14",
       "source": "FRED BAMLH0A0HYM2"
     },
     "hyAccel": {
-      "value": 25.0,
-      "date": "2026-12-11",
+      "value": 22.0,
+      "date": "2026-12-14",
       "source": "FRED BAMLH0A0HYM2, 5 séances"
     },
     "usCpi": {
@@ -27,13 +27,13 @@
       "source": "BLS, CPI sur 12 mois"
     },
     "us10y": {
-      "value": 4.86,
-      "date": "2026-12-14",
+      "value": 4.84,
+      "date": "2026-12-15",
       "source": "Trésor US"
     },
     "concentration": {
-      "value": 36.2,
-      "date": "2026-12-15",
+      "value": 36.1,
+      "date": "2026-12-16",
       "source": "slickcharts.com"
     },
     "buffett": {
@@ -45,12 +45,12 @@
       "rank": 99
     },
     "stoxxDD": {
-      "value": -3.31,
-      "date": "2026-12-14",
-      "last": 642.16,
+      "value": -4.43,
+      "date": "2026-12-15",
+      "last": 634.71,
       "high": 664.14,
       "highDate": "2026-11-13",
-      "chg1m": -3.31,
+      "chg1m": -4.43,
       "weeklyClose": 643.67,
       "weeklyDate": "2026-12-11",
       "source": "abcbourse + historique du robot"
@@ -66,23 +66,23 @@
       "source": "HICP zone euro sur 12 mois (Eurostat EA TOTAL)"
     },
     "kospiDD": {
-      "value": -45.03,
-      "date": "2026-12-15",
-      "last": 5010.04,
+      "value": -44.71,
+      "date": "2026-12-16",
+      "last": 5039.69,
       "high": 9114.55,
       "highDate": "2026-06-22",
-      "chg1m": -5.3,
+      "chg1m": -1.19,
       "weeklyClose": 5064.32,
       "weeklyDate": "2026-12-11",
       "source": "Kospi (Naver), source officielle"
     },
     "taiexDD": {
-      "value": -27.54,
-      "date": "2026-12-15",
-      "last": 36102.06,
+      "value": -26.0,
+      "date": "2026-12-16",
+      "last": 36866.52,
       "high": 49822.55,
       "highDate": "2026-10-06",
-      "chg1m": -17.34,
+      "chg1m": -10.17,
       "weeklyClose": 36814.39,
       "weeklyDate": "2026-12-11",
       "source": "Taiex (TWSE), source officielle"
