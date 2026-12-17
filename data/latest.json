@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-16T09:57:33Z",
+  "updated": "2026-12-17T02:45:15Z",
   "values": {
     "vix": {
-      "value": 25.4,
-      "date": "2026-12-15",
+      "value": 23.77,
+      "date": "2026-12-16",
       "source": "Cboe VIX"
     },
     "vixTerm": {
-      "value": 0.64,
-      "date": "2026-12-15",
+      "value": -0.52,
+      "date": "2026-12-16",
       "source": "Cboe VIX9D - VIX"
     },
     "hyStruct": {
-      "value": 3.85,
-      "date": "2026-12-14",
+      "value": 3.91,
+      "date": "2026-12-15",
       "source": "FRED BAMLH0A0HYM2"
     },
     "hyAccel": {
-      "value": 22.0,
-      "date": "2026-12-14",
+      "value": 31.0,
+      "date": "2026-12-15",
       "source": "FRED BAMLH0A0HYM2, 5 séances"
     },
     "usCpi": {
@@ -27,13 +27,13 @@
       "source": "BLS, CPI sur 12 mois"
     },
     "us10y": {
-      "value": 4.84,
-      "date": "2026-12-15",
+      "value": 4.9,
+      "date": "2026-12-16",
       "source": "Trésor US"
     },
     "concentration": {
-      "value": 36.1,
-      "date": "2026-12-16",
+      "value": 36.0,
+      "date": "2026-12-17",
       "source": "slickcharts.com"
     },
     "buffett": {
@@ -45,19 +45,19 @@
       "rank": 99
     },
     "stoxxDD": {
-      "value": -4.43,
-      "date": "2026-12-15",
-      "last": 634.71,
+      "value": -5.29,
+      "date": "2026-12-16",
+      "last": 629.03,
       "high": 664.14,
       "highDate": "2026-11-13",
-      "chg1m": -4.43,
+      "chg1m": -5.02,
       "weeklyClose": 643.67,
       "weeklyDate": "2026-12-11",
       "source": "abcbourse + historique du robot"
     },
     "bund10y": {
       "value": 3.16,
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "source": "BCE, taux 10 ans zone euro AAA"
     },
     "euCpi": {
@@ -66,12 +66,12 @@
       "source": "HICP zone euro sur 12 mois (Eurostat EA TOTAL)"
     },
     "kospiDD": {
-      "value": -44.71,
-      "date": "2026-12-16",
-      "last": 5039.69,
+      "value": -43.5,
+      "date": "2026-12-17",
+      "last": 5149.82,
       "high": 9114.55,
       "highDate": "2026-06-22",
-      "chg1m": -1.19,
+      "chg1m": 3.65,
       "weeklyClose": 5064.32,
       "weeklyDate": "2026-12-11",
       "source": "Kospi (Naver), source officielle"
