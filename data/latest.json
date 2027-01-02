@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:09:10Z",
+  "updated": "2027-01-02T02:54:01Z",
   "values": {
     "vix": {
       "value": 17.69,
@@ -33,7 +33,7 @@
     },
     "concentration": {
       "value": 36.7,
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "source": "slickcharts.com"
     },
     "buffett": {
